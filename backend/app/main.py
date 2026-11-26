@@ -185,13 +185,13 @@ def create_activity(payload: ActivityCreate, db: Session = Depends(get_db)):
         activity_code=f"ROPA-{count:03d}",
         **payload.model_dump()
     )
-    evaluate_activity(new_act, db)
-    db.add(new_act)
-    db.flush()  # <-- Add this line so PostgreSQL assigns new_act.id
-    _log_audit(db, new_act.organization_id, new_act.id, "Created", f"Initial Risk: {new_act.risk_score} | Sub-Group: {new_act.sub_group}")
+    evaluate_activity(act, db)
+    db.add(act)
+    db.flush()  # Assigns act.id before logging the audit entry
+    _log_audit(db, act.organization_id, act.id, "Created", f"Initial Risk: {act.risk_score} | Sub-Group: {act.sub_group}")
     db.commit()
-    db.refresh(new_act)
-    return {"id": new_act.id, "activity_code": new_act.activity_code, "risk_score": new_act.risk_score}
+    db.refresh(act)
+    return {"id": act.id, "activity_code": act.activity_code, "risk_score": act.risk_score}
 
 class ActivityUpdate(BaseModel):
     sub_group: str
