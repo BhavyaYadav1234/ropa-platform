@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+
+# OS / Editor
+.DS_Store
+Thumbs.db
