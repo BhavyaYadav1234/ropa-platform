@@ -2,6 +2,14 @@
 
 Multi-tenant Record of Processing Activities (RoPA), Data Lineage, and DPIA Compliance platform aligned with **India's Digital Personal Data Protection (DPDP) Act 2023**, **ISO/IEC 27701**, and **GDPR Article 30**.
 
+## Regulatory & Standards References
+
+The deterministic rules engine and risk scoring logic in this project are mapped against public statutory and compliance frameworks:
+
+* **Digital Personal Data Protection (DPDP) Act, 2023 (India):** Section 5 (Notice), Section 6 (Consent), Section 7 (Certain Legitimate Uses), Section 9 (Processing of Personal Data of Children), Section 11–13 (Rights & Duties of Data Principals), and Section 16 (Cross-Border Transfers).
+* **ISO/IEC 27701:2019:** Privacy Information Management System (PIMS) requirements for PII Controllers and PII Processors.
+* **EU GDPR Article 30:** Standard Record of Processing Activities (RoPA) documentation baseline.
+
 * **Live Demo:** [https://ropa-platform.vercel.app](https://ropa-platform.vercel.app) *(Note: Hosted on Render's free tier—the first request after 15 minutes of inactivity takes ~50 seconds to wake up).*
 * **License:** MIT License (Free & Open Source)
 
@@ -54,3 +62,10 @@ Complete DPIA & DPO Sign-Off on the right-hand inspector panel, then inspect the
 Toggle Full Map on the React Flow canvas to inspect cross-system and cross-vendor connections.
 
 Click Audit Report in the top bar and export a landscape PDF summary.
+
+## Contributing & Feedback
+
+Since this is an active learning project, contributions, bug reports, and compliance rule suggestions are very welcome!
+
+* **Report a Bug or Suggest a Rule:** Open an issue in the [GitHub Issues](https://github.com/BhavyaYadav1234/ropa-platform/issues) tab.
+* **Submit Improvements:** Fork the repository, create a feature branch (`git checkout -b feature/your-idea`), and open a Pull Request.
