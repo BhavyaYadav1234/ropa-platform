@@ -10,7 +10,7 @@ The deterministic rules engine and risk scoring logic in this project are mapped
 * **ISO/IEC 27701:2019:** Privacy Information Management System (PIMS) requirements for PII Controllers and PII Processors.
 * **EU GDPR Article 30:** Standard Record of Processing Activities (RoPA) documentation baseline.
 
-* **Live Demo:** [https://ropa-platform.vercel.app](https://ropa-platform.vercel.app) *(Note: Hosted on Render's free tier—the first request after 15 minutes of inactivity takes ~50 seconds to wake up).*
+* **Live Demo:** [https://ropa-platform.vercel.app](https://ropa-platform.vercel.app) *(Note: Hosted on Render's free tier—the first request after 15 minutes of inactivity takes ~50 seconds to wake up). And changes made by any user are visble to all.*
 * **License:** MIT License (Free & Open Source)
 
 ## Why This Project Exists (Open-Source & Zero-AI-Cost Design)
